@@ -1,0 +1,441 @@
+region,indicator,reference_month,value
+Ashanti,digital_loan_default_rate,2025-01,11.996
+Ashanti,digital_loan_default_rate,2025-02,11.277
+Ashanti,digital_loan_default_rate,2025-03,9.277
+Ashanti,digital_loan_default_rate,2025-04,5.26
+Ashanti,digital_loan_default_rate,2025-05,7.042
+Ashanti,digital_loan_default_rate,2025-06,4.501
+Ashanti,digital_loan_default_rate,2025-07,2.599
+Ashanti,digital_loan_default_rate,2025-08,2.844
+Ashanti,digital_loan_default_rate,2025-09,2.702
+Ashanti,digital_loan_default_rate,2025-10,4.542
+Ashanti,digital_loan_default_rate,2025-11,-0.145
+Ashanti,food_price_index,2025-01,121.259
+Ashanti,food_price_index,2025-02,123.684
+Ashanti,food_price_index,2025-03,118.301
+Ashanti,food_price_index,2025-04,116.356
+Ashanti,food_price_index,2025-05,117.869
+Ashanti,food_price_index,2025-06,115.048
+Ashanti,food_price_index,2025-07,112.953
+Ashanti,food_price_index,2025-08,111.06
+Ashanti,food_price_index,2025-09,113.481
+Ashanti,food_price_index,2025-10,112.009
+Ashanti,food_price_index,2025-11,110.713
+Ashanti,microfinance_par30,2025-01,16.125
+Ashanti,microfinance_par30,2025-02,14.936
+Ashanti,microfinance_par30,2025-03,11.687
+Ashanti,microfinance_par30,2025-04,8.437
+Ashanti,microfinance_par30,2025-05,10.217
+Ashanti,microfinance_par30,2025-06,5.42
+Ashanti,microfinance_par30,2025-07,4.285
+Ashanti,microfinance_par30,2025-08,4.427
+Ashanti,microfinance_par30,2025-09,4.8
+Ashanti,microfinance_par30,2025-10,5.836
+Ashanti,microfinance_par30,2025-11,-0.056
+Ashanti,regional_activity_index,2025-01,90.494
+Ashanti,regional_activity_index,2025-02,93.097
+Ashanti,regional_activity_index,2025-03,94.218
+Ashanti,regional_activity_index,2025-04,101.784
+Ashanti,regional_activity_index,2025-05,97.709
+Ashanti,regional_activity_index,2025-06,101.727
+Ashanti,regional_activity_index,2025-07,102.295
+Ashanti,regional_activity_index,2025-08,104.014
+Ashanti,regional_activity_index,2025-09,101.364
+Ashanti,regional_activity_index,2025-10,103.379
+Ashanti,regional_activity_index,2025-11,107.669
+Bono,digital_loan_default_rate,2025-01,9.309
+Bono,digital_loan_default_rate,2025-02,7.569
+Bono,digital_loan_default_rate,2025-03,10.182
+Bono,digital_loan_default_rate,2025-04,13.322
+Bono,digital_loan_default_rate,2025-05,14.941
+Bono,digital_loan_default_rate,2025-06,9.512
+Bono,digital_loan_default_rate,2025-07,8.011
+Bono,digital_loan_default_rate,2025-08,5.254
+Bono,digital_loan_default_rate,2025-09,2.762
+Bono,digital_loan_default_rate,2025-10,3.978
+Bono,digital_loan_default_rate,2025-11,4.195
+Bono,food_price_index,2025-01,122.035
+Bono,food_price_index,2025-02,120.615
+Bono,food_price_index,2025-03,119.732
+Bono,food_price_index,2025-04,121.216
+Bono,food_price_index,2025-05,123.935
+Bono,food_price_index,2025-06,118.884
+Bono,food_price_index,2025-07,116.039
+Bono,food_price_index,2025-08,111.263
+Bono,food_price_index,2025-09,114.057
+Bono,food_price_index,2025-10,113.384
+Bono,food_price_index,2025-11,112.808
+Bono,microfinance_par30,2025-01,11.596
+Bono,microfinance_par30,2025-02,11.067
+Bono,microfinance_par30,2025-03,13.162
+Bono,microfinance_par30,2025-04,16.702
+Bono,microfinance_par30,2025-05,21.123
+Bono,microfinance_par30,2025-06,14.052
+Bono,microfinance_par30,2025-07,10.836
+Bono,microfinance_par30,2025-08,6.119
+Bono,microfinance_par30,2025-09,5.237
+Bono,microfinance_par30,2025-10,6.491
+Bono,microfinance_par30,2025-11,5.559
+Bono,regional_activity_index,2025-01,95.471
+Bono,regional_activity_index,2025-02,94.663
+Bono,regional_activity_index,2025-03,93.721
+Bono,regional_activity_index,2025-04,88.918
+Bono,regional_activity_index,2025-05,87.406
+Bono,regional_activity_index,2025-06,94.725
+Bono,regional_activity_index,2025-07,98.354
+Bono,regional_activity_index,2025-08,103.449
+Bono,regional_activity_index,2025-09,98.757
+Bono,regional_activity_index,2025-10,102.398
+Bono,regional_activity_index,2025-11,103.357
+Central,digital_loan_default_rate,2025-01,6.467
+Central,digital_loan_default_rate,2025-02,7.57
+Central,digital_loan_default_rate,2025-03,8.542
+Central,digital_loan_default_rate,2025-04,8.499
+Central,digital_loan_default_rate,2025-05,7.91
+Central,digital_loan_default_rate,2025-06,4.763
+Central,digital_loan_default_rate,2025-07,5.867
+Central,digital_loan_default_rate,2025-08,7.413
+Central,digital_loan_default_rate,2025-09,4.325
+Central,digital_loan_default_rate,2025-10,4.969
+Central,digital_loan_default_rate,2025-11,-0.378
+Central,food_price_index,2025-01,119.301
+Central,food_price_index,2025-02,119.992
+Central,food_price_index,2025-03,117.26
+Central,food_price_index,2025-04,116.495
+Central,food_price_index,2025-05,118.472
+Central,food_price_index,2025-06,113.17
+Central,food_price_index,2025-07,113.167
+Central,food_price_index,2025-08,115.235
+Central,food_price_index,2025-09,114.282
+Central,food_price_index,2025-10,112.537
+Central,food_price_index,2025-11,109.443
+Central,microfinance_par30,2025-01,8.566
+Central,microfinance_par30,2025-02,11.407
+Central,microfinance_par30,2025-03,11.701
+Central,microfinance_par30,2025-04,10.298
+Central,microfinance_par30,2025-05,10.648
+Central,microfinance_par30,2025-06,6.361
+Central,microfinance_par30,2025-07,6.974
+Central,microfinance_par30,2025-08,11.204
+Central,microfinance_par30,2025-09,6.993
+Central,microfinance_par30,2025-10,5.351
+Central,microfinance_par30,2025-11,0.584
+Central,regional_activity_index,2025-01,100.205
+Central,regional_activity_index,2025-02,97.254
+Central,regional_activity_index,2025-03,99.451
+Central,regional_activity_index,2025-04,97.059
+Central,regional_activity_index,2025-05,96.145
+Central,regional_activity_index,2025-06,100.46
+Central,regional_activity_index,2025-07,99.135
+Central,regional_activity_index,2025-08,98.755
+Central,regional_activity_index,2025-09,99.921
+Central,regional_activity_index,2025-10,108.32
+Central,regional_activity_index,2025-11,104.279
+Eastern,digital_loan_default_rate,2025-01,12.549
+Eastern,digital_loan_default_rate,2025-02,9.64
+Eastern,digital_loan_default_rate,2025-03,9.536
+Eastern,digital_loan_default_rate,2025-04,3.388
+Eastern,digital_loan_default_rate,2025-05,6.164
+Eastern,digital_loan_default_rate,2025-06,3.578
+Eastern,digital_loan_default_rate,2025-07,4.236
+Eastern,digital_loan_default_rate,2025-08,5.588
+Eastern,digital_loan_default_rate,2025-09,0.888
+Eastern,digital_loan_default_rate,2025-10,3.348
+Eastern,digital_loan_default_rate,2025-11,2.507
+Eastern,food_price_index,2025-01,122.271
+Eastern,food_price_index,2025-02,119.786
+Eastern,food_price_index,2025-03,119.124
+Eastern,food_price_index,2025-04,116.642
+Eastern,food_price_index,2025-05,115.897
+Eastern,food_price_index,2025-06,113.596
+Eastern,food_price_index,2025-07,113.906
+Eastern,food_price_index,2025-08,113.951
+Eastern,food_price_index,2025-09,112.835
+Eastern,food_price_index,2025-10,112.921
+Eastern,food_price_index,2025-11,110.238
+Eastern,microfinance_par30,2025-01,17.488
+Eastern,microfinance_par30,2025-02,13.161
+Eastern,microfinance_par30,2025-03,12.06
+Eastern,microfinance_par30,2025-04,4.809
+Eastern,microfinance_par30,2025-05,9.144
+Eastern,microfinance_par30,2025-06,5.801
+Eastern,microfinance_par30,2025-07,6.391
+Eastern,microfinance_par30,2025-08,6.688
+Eastern,microfinance_par30,2025-09,1.802
+Eastern,microfinance_par30,2025-10,2.191
+Eastern,microfinance_par30,2025-11,2.586
+Eastern,regional_activity_index,2025-01,89.957
+Eastern,regional_activity_index,2025-02,93.901
+Eastern,regional_activity_index,2025-03,97.287
+Eastern,regional_activity_index,2025-04,102.991
+Eastern,regional_activity_index,2025-05,98.807
+Eastern,regional_activity_index,2025-06,102.802
+Eastern,regional_activity_index,2025-07,102.911
+Eastern,regional_activity_index,2025-08,100.794
+Eastern,regional_activity_index,2025-09,105.888
+Eastern,regional_activity_index,2025-10,104.12
+Eastern,regional_activity_index,2025-11,103.765
+Greater Accra,digital_loan_default_rate,2025-01,8.381
+Greater Accra,digital_loan_default_rate,2025-02,8.445
+Greater Accra,digital_loan_default_rate,2025-03,9.379
+Greater Accra,digital_loan_default_rate,2025-04,6.832
+Greater Accra,digital_loan_default_rate,2025-05,5.35
+Greater Accra,digital_loan_default_rate,2025-06,5.469
+Greater Accra,digital_loan_default_rate,2025-07,5.325
+Greater Accra,digital_loan_default_rate,2025-08,6.865
+Greater Accra,digital_loan_default_rate,2025-09,5.923
+Greater Accra,digital_loan_default_rate,2025-10,0.799
+Greater Accra,digital_loan_default_rate,2025-11,2.889
+Greater Accra,food_price_index,2025-01,120.779
+Greater Accra,food_price_index,2025-02,119.961
+Greater Accra,food_price_index,2025-03,119.331
+Greater Accra,food_price_index,2025-04,117.983
+Greater Accra,food_price_index,2025-05,115.672
+Greater Accra,food_price_index,2025-06,114.691
+Greater Accra,food_price_index,2025-07,116.066
+Greater Accra,food_price_index,2025-08,112.869
+Greater Accra,food_price_index,2025-09,111.906
+Greater Accra,food_price_index,2025-10,110.72
+Greater Accra,food_price_index,2025-11,110.875
+Greater Accra,microfinance_par30,2025-01,10.907
+Greater Accra,microfinance_par30,2025-02,12.27
+Greater Accra,microfinance_par30,2025-03,11.886
+Greater Accra,microfinance_par30,2025-04,10.076
+Greater Accra,microfinance_par30,2025-05,6.838
+Greater Accra,microfinance_par30,2025-06,6.186
+Greater Accra,microfinance_par30,2025-07,6.907
+Greater Accra,microfinance_par30,2025-08,8.961
+Greater Accra,microfinance_par30,2025-09,6.694
+Greater Accra,microfinance_par30,2025-10,2.811
+Greater Accra,microfinance_par30,2025-11,5.643
+Greater Accra,regional_activity_index,2025-01,97.974
+Greater Accra,regional_activity_index,2025-02,94.363
+Greater Accra,regional_activity_index,2025-03,97.783
+Greater Accra,regional_activity_index,2025-04,96.348
+Greater Accra,regional_activity_index,2025-05,100.798
+Greater Accra,regional_activity_index,2025-06,101.485
+Greater Accra,regional_activity_index,2025-07,103.087
+Greater Accra,regional_activity_index,2025-08,99.563
+Greater Accra,regional_activity_index,2025-09,101.101
+Greater Accra,regional_activity_index,2025-10,104.146
+Greater Accra,regional_activity_index,2025-11,103.156
+Northern,digital_loan_default_rate,2025-01,13.44
+Northern,digital_loan_default_rate,2025-02,14.988
+Northern,digital_loan_default_rate,2025-03,13.388
+Northern,digital_loan_default_rate,2025-04,14.982
+Northern,digital_loan_default_rate,2025-05,11.567
+Northern,digital_loan_default_rate,2025-06,13.972
+Northern,digital_loan_default_rate,2025-07,9.833
+Northern,digital_loan_default_rate,2025-08,8.35
+Northern,digital_loan_default_rate,2025-09,8.114
+Northern,digital_loan_default_rate,2025-10,6.812
+Northern,digital_loan_default_rate,2025-11,3.166
+Northern,food_price_index,2025-01,125.381
+Northern,food_price_index,2025-02,124.928
+Northern,food_price_index,2025-03,121.217
+Northern,food_price_index,2025-04,123.036
+Northern,food_price_index,2025-05,118.726
+Northern,food_price_index,2025-06,122.337
+Northern,food_price_index,2025-07,118.256
+Northern,food_price_index,2025-08,113.561
+Northern,food_price_index,2025-09,112.764
+Northern,food_price_index,2025-10,112.699
+Northern,food_price_index,2025-11,112.471
+Northern,microfinance_par30,2025-01,19.575
+Northern,microfinance_par30,2025-02,19.171
+Northern,microfinance_par30,2025-03,17.406
+Northern,microfinance_par30,2025-04,20.946
+Northern,microfinance_par30,2025-05,16.322
+Northern,microfinance_par30,2025-06,18.161
+Northern,microfinance_par30,2025-07,13.21
+Northern,microfinance_par30,2025-08,11.672
+Northern,microfinance_par30,2025-09,8.962
+Northern,microfinance_par30,2025-10,7.56
+Northern,microfinance_par30,2025-11,4.097
+Northern,regional_activity_index,2025-01,86.864
+Northern,regional_activity_index,2025-02,87.045
+Northern,regional_activity_index,2025-03,90.419
+Northern,regional_activity_index,2025-04,83.084
+Northern,regional_activity_index,2025-05,91.046
+Northern,regional_activity_index,2025-06,87.264
+Northern,regional_activity_index,2025-07,94.624
+Northern,regional_activity_index,2025-08,93.204
+Northern,regional_activity_index,2025-09,97.799
+Northern,regional_activity_index,2025-10,95.482
+Northern,regional_activity_index,2025-11,100.772
+Upper East,digital_loan_default_rate,2025-01,15.765
+Upper East,digital_loan_default_rate,2025-02,16.269
+Upper East,digital_loan_default_rate,2025-03,10.892
+Upper East,digital_loan_default_rate,2025-04,14.72
+Upper East,digital_loan_default_rate,2025-05,16.544
+Upper East,digital_loan_default_rate,2025-06,14.777
+Upper East,digital_loan_default_rate,2025-07,13.165
+Upper East,digital_loan_default_rate,2025-08,6.453
+Upper East,digital_loan_default_rate,2025-09,9.172
+Upper East,digital_loan_default_rate,2025-10,3.65
+Upper East,digital_loan_default_rate,2025-11,9.259
+Upper East,food_price_index,2025-01,127.146
+Upper East,food_price_index,2025-02,125.785
+Upper East,food_price_index,2025-03,121.701
+Upper East,food_price_index,2025-04,120.588
+Upper East,food_price_index,2025-05,123.939
+Upper East,food_price_index,2025-06,120.948
+Upper East,food_price_index,2025-07,119.921
+Upper East,food_price_index,2025-08,113.476
+Upper East,food_price_index,2025-09,115.982
+Upper East,food_price_index,2025-10,111.005
+Upper East,food_price_index,2025-11,111.296
+Upper East,microfinance_par30,2025-01,19.916
+Upper East,microfinance_par30,2025-02,21.384
+Upper East,microfinance_par30,2025-03,16.254
+Upper East,microfinance_par30,2025-04,18.078
+Upper East,microfinance_par30,2025-05,21.763
+Upper East,microfinance_par30,2025-06,20.044
+Upper East,microfinance_par30,2025-07,14.603
+Upper East,microfinance_par30,2025-08,8.315
+Upper East,microfinance_par30,2025-09,12.037
+Upper East,microfinance_par30,2025-10,5.738
+Upper East,microfinance_par30,2025-11,8.158
+Upper East,regional_activity_index,2025-01,84.856
+Upper East,regional_activity_index,2025-02,84.751
+Upper East,regional_activity_index,2025-03,91.194
+Upper East,regional_activity_index,2025-04,86.215
+Upper East,regional_activity_index,2025-05,83.299
+Upper East,regional_activity_index,2025-06,91.311
+Upper East,regional_activity_index,2025-07,89.868
+Upper East,regional_activity_index,2025-08,100.225
+Upper East,regional_activity_index,2025-09,97.572
+Upper East,regional_activity_index,2025-10,104.448
+Upper East,regional_activity_index,2025-11,102.601
+Upper West,digital_loan_default_rate,2025-01,16.685
+Upper West,digital_loan_default_rate,2025-02,12.071
+Upper West,digital_loan_default_rate,2025-03,12.981
+Upper West,digital_loan_default_rate,2025-04,15.697
+Upper West,digital_loan_default_rate,2025-05,18.599
+Upper West,digital_loan_default_rate,2025-06,14.79
+Upper West,digital_loan_default_rate,2025-07,14.011
+Upper West,digital_loan_default_rate,2025-08,6.616
+Upper West,digital_loan_default_rate,2025-09,8.877
+Upper West,digital_loan_default_rate,2025-10,9.206
+Upper West,digital_loan_default_rate,2025-11,3.426
+Upper West,food_price_index,2025-01,126.608
+Upper West,food_price_index,2025-02,122.275
+Upper West,food_price_index,2025-03,124.059
+Upper West,food_price_index,2025-04,125.1
+Upper West,food_price_index,2025-05,125.028
+Upper West,food_price_index,2025-06,122.156
+Upper West,food_price_index,2025-07,119.047
+Upper West,food_price_index,2025-08,112.527
+Upper West,food_price_index,2025-09,114.403
+Upper West,food_price_index,2025-10,112.473
+Upper West,food_price_index,2025-11,110.185
+Upper West,microfinance_par30,2025-01,22.61
+Upper West,microfinance_par30,2025-02,15.68
+Upper West,microfinance_par30,2025-03,18.649
+Upper West,microfinance_par30,2025-04,22.959
+Upper West,microfinance_par30,2025-05,22.366
+Upper West,microfinance_par30,2025-06,19.976
+Upper West,microfinance_par30,2025-07,18.44
+Upper West,microfinance_par30,2025-08,9.691
+Upper West,microfinance_par30,2025-09,10.225
+Upper West,microfinance_par30,2025-10,12.337
+Upper West,microfinance_par30,2025-11,3.452
+Upper West,regional_activity_index,2025-01,85.112
+Upper West,regional_activity_index,2025-02,91.274
+Upper West,regional_activity_index,2025-03,90.691
+Upper West,regional_activity_index,2025-04,85.886
+Upper West,regional_activity_index,2025-05,82.9
+Upper West,regional_activity_index,2025-06,88.577
+Upper West,regional_activity_index,2025-07,88.598
+Upper West,regional_activity_index,2025-08,98.627
+Upper West,regional_activity_index,2025-09,101.915
+Upper West,regional_activity_index,2025-10,96.237
+Upper West,regional_activity_index,2025-11,105.842
+Volta,digital_loan_default_rate,2025-01,10.37
+Volta,digital_loan_default_rate,2025-02,11.23
+Volta,digital_loan_default_rate,2025-03,10.233
+Volta,digital_loan_default_rate,2025-04,7.799
+Volta,digital_loan_default_rate,2025-05,5.827
+Volta,digital_loan_default_rate,2025-06,3.054
+Volta,digital_loan_default_rate,2025-07,4.3
+Volta,digital_loan_default_rate,2025-08,1.418
+Volta,digital_loan_default_rate,2025-09,3.309
+Volta,digital_loan_default_rate,2025-10,3.032
+Volta,digital_loan_default_rate,2025-11,1.144
+Volta,food_price_index,2025-01,122.957
+Volta,food_price_index,2025-02,122.469
+Volta,food_price_index,2025-03,118.482
+Volta,food_price_index,2025-04,117.985
+Volta,food_price_index,2025-05,115.233
+Volta,food_price_index,2025-06,114.581
+Volta,food_price_index,2025-07,115.079
+Volta,food_price_index,2025-08,111.213
+Volta,food_price_index,2025-09,112.002
+Volta,food_price_index,2025-10,112.371
+Volta,food_price_index,2025-11,109.805
+Volta,microfinance_par30,2025-01,14.613
+Volta,microfinance_par30,2025-02,15.416
+Volta,microfinance_par30,2025-03,13.047
+Volta,microfinance_par30,2025-04,12.051
+Volta,microfinance_par30,2025-05,7.644
+Volta,microfinance_par30,2025-06,4.999
+Volta,microfinance_par30,2025-07,5.984
+Volta,microfinance_par30,2025-08,2.304
+Volta,microfinance_par30,2025-09,6.174
+Volta,microfinance_par30,2025-10,4.896
+Volta,microfinance_par30,2025-11,3.5
+Volta,regional_activity_index,2025-01,93.974
+Volta,regional_activity_index,2025-02,93.364
+Volta,regional_activity_index,2025-03,95.609
+Volta,regional_activity_index,2025-04,94.35
+Volta,regional_activity_index,2025-05,101.384
+Volta,regional_activity_index,2025-06,103.074
+Volta,regional_activity_index,2025-07,103.759
+Volta,regional_activity_index,2025-08,107.864
+Volta,regional_activity_index,2025-09,101.48
+Volta,regional_activity_index,2025-10,105.246
+Volta,regional_activity_index,2025-11,107.946
+Western,digital_loan_default_rate,2025-01,6.583
+Western,digital_loan_default_rate,2025-02,11.967
+Western,digital_loan_default_rate,2025-03,4.115
+Western,digital_loan_default_rate,2025-04,5.74
+Western,digital_loan_default_rate,2025-05,7.834
+Western,digital_loan_default_rate,2025-06,4.198
+Western,digital_loan_default_rate,2025-07,3.811
+Western,digital_loan_default_rate,2025-08,6.525
+Western,digital_loan_default_rate,2025-09,2.3
+Western,digital_loan_default_rate,2025-10,1.514
+Western,digital_loan_default_rate,2025-11,0.638
+Western,food_price_index,2025-01,118.509
+Western,food_price_index,2025-02,122.48
+Western,food_price_index,2025-03,116.566
+Western,food_price_index,2025-04,115.608
+Western,food_price_index,2025-05,116.692
+Western,food_price_index,2025-06,115.354
+Western,food_price_index,2025-07,114.655
+Western,food_price_index,2025-08,111.248
+Western,food_price_index,2025-09,112.787
+Western,food_price_index,2025-10,108.823
+Western,food_price_index,2025-11,111.509
+Western,microfinance_par30,2025-01,6.725
+Western,microfinance_par30,2025-02,15.299
+Western,microfinance_par30,2025-03,6.907
+Western,microfinance_par30,2025-04,8.138
+Western,microfinance_par30,2025-05,9.123
+Western,microfinance_par30,2025-06,6.846
+Western,microfinance_par30,2025-07,4.302
+Western,microfinance_par30,2025-08,8.004
+Western,microfinance_par30,2025-09,2.568
+Western,microfinance_par30,2025-10,-0.238
+Western,microfinance_par30,2025-11,-1.132
+Western,regional_activity_index,2025-01,99.324
+Western,regional_activity_index,2025-02,90.335
+Western,regional_activity_index,2025-03,102.115
+Western,regional_activity_index,2025-04,100.261
+Western,regional_activity_index,2025-05,95.518
+Western,regional_activity_index,2025-06,102.443
+Western,regional_activity_index,2025-07,101.661
+Western,regional_activity_index,2025-08,99.123
+Western,regional_activity_index,2025-09,103.392
+Western,regional_activity_index,2025-10,106.293
+Western,regional_activity_index,2025-11,108.015
